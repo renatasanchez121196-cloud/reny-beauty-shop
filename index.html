@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reny Beauty Shop - Perfumería nicho, árabe, gourmand, maquillaje y skincare. Visítanos en renybeautyshop.com.">
+    <title>Reny Beauty Shop | Perfumes, Maquillaje y Skincare</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- ii. Header: Encabezado con título y menú de navegación -->
+    <header>
+        <div class="contenedor-header">
+            <h1>Reny Beauty Shop</h1>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#presentacion">Nosotros</a></li>
+                    <li><a href="#catalogo">Catálogo y Horarios</a></li>
+                    <li><a href="#multimedia">Video</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- iii. Sección de presentación: Imagen relevante y texto descriptivo -->
+        <section id="presentacion" class="seccion-clara">
+            <div class="contenedor-presentacion">
+                <img src="logo.png" alt="Logotipo oficial de Reny Beauty Shop con detalles florales y letras doradas">
+                <div class="texto-presentacion">
+                    <h2>Realza tu esencia con nuestra colección</h2>
+                    <p>
+                        Bienvenida a <strong>Reny Beauty Shop</strong>, tu espacio dedicado al cuidado personal y la belleza. 
+                        Nos especializamos en ofrecer una selección exclusiva de <strong>perfumes</strong> (gourmand, nicho y líneas árabes), 
+                        <strong>maquillaje</strong> de alta calidad, productos de <strong>skincare</strong> y accesorios pensados para ti. 
+                        Explora todo nuestro catálogo en línea a través de nuestro sitio oficial 
+                        <a href="https://www.renybeautyshop.com" target="_blank" rel="noopener noreferrer">renybeautyshop.com</a> 
+                        o visítanos en nuestra tienda física.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- v. Tabla de información: Categorías, productos destacados y disponibilidad -->
+        <section id="catalogo" class="seccion-alterna">
+            <h2>Nuestras Líneas y Horarios de Atención</h2>
+            <p class="subtitulo">Conoce la distribución de nuestros productos y cuándo puedes visitarnos.</p>
+            
+            <div class="tabla-responsiva">
+                <table>
+                    <caption>Catálogo principal y horarios de Reny Beauty Shop</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Categoría</th>
+                            <th scope="col">Productos Destacados</th>
+                            <th scope="col">Rango de Precios (MXN)</th>
+                            <th scope="col">Disponibilidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Perfumería</strong></td>
+                            <td>Fragancias árabes, gourmand, nicho e inspiraciones</td>
+                            <td>$350 - $2,800</td>
+                            <td>Tienda física y envíos web</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Maquillaje</strong></td>
+                            <td>Labiales, bases, paletas de sombras y rubores</td>
+                            <td>$120 - $950</td>
+                            <td>Tienda física y envíos web</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Skincare</strong></td>
+                            <td>Sueros faciales, limpiadores, hidratantes y mascarillas</td>
+                            <td>$150 - $1,100</td>
+                            <td>Tienda física y envíos web</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Accesorios y Varios</strong></td>
+                            <td>Planchas para cabello, cepillos, joyería y cuidado corporal</td>
+                            <td>$50 - $1,200</td>
+                            <td>Tienda física (fines de semana y tardes)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- vi. Sección multimedia: Video incrustado responsivo -->
+        <section id="multimedia" class="seccion-clara">
+            <h2>Tutorial de Maquillaje Paso a Paso</h2>
+            <p class="subtitulo">Aprende a sacar el máximo provecho a tus productos de skincare y maquillaje con esta guía completa.</p>
+            
+            <div class="contenedor-video">
+                <iframe 
+                    src="https://www.youtube.com/embed/HLznA0pbwBc" 
+                    title="NO te sabes maquillar - Maquillaje paso a paso para principiantes" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- iv. Formulario de contacto: Validación con atributos HTML5 -->
+        <section id="contacto" class="seccion-alterna">
+            <h2>Contáctanos</h2>
+            <p class="subtitulo">¿Buscas algún perfume en especial o tienes dudas sobre tu pedido? Escríbenos.</p>
+
+            <form action="#" method="post" class="formulario-contacto">
+                <div class="campo-formulario">
+                    <label for="nombre">Nombre completo:</label>
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        name="nombre" 
+                        placeholder="Ej. Renata Sánchez" 
+                        required 
+                        minlength="3" 
+                        maxlength="60">
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="correo">Correo electrónico:</label>
+                    <input 
+                        type="email" 
+                        id="correo" 
+                        name="correo" 
+                        placeholder="ejemplo@correo.com" 
+                        required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea 
+                        id="mensaje" 
+                        name="mensaje" 
+                        rows="5" 
+                        placeholder="Escribe aquí tu consulta sobre perfumes, maquillaje o skincare..." 
+                        required 
+                        minlength="10" 
+                        maxlength="500"></textarea>
+                </div>
+
+                <button type="submit" class="boton-enviar">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- vii. Footer: Pie de página con copyright y enlaces a redes sociales -->
+    <footer>
+        <div class="contenedor-footer">
+            <p>&copy; 2026 <strong>Reny Beauty Shop</strong>. Todos los derechos reservados.</p>
+            <div class="redes-sociales">
+                <a href="https://www.renybeautyshop.com" target="_blank" rel="noopener noreferrer">Sitio Web Oficial</a>
+                <span>|</span>
+                <a href="https://www.instagram.com/renatabeautyshop2026/" target="_blank" rel="noopener noreferrer">Síguenos en Instagram (@renatabeautyshop2026)</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
